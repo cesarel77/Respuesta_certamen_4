@@ -59,7 +59,7 @@ let peliculas = [
     },
     {
         id: 6,
-        titulo: 'Entre diablo andan las monjas',
+        titulo: 'Entre las monjas anda el diablo',
         anio: 1973,
         duracion: '1:43:10',
         genero: 'Mexicana',
